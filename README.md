@@ -44,6 +44,8 @@ if you don't like something about me, or just feel like i'm annoying to you for 
 
 and lastly just mind your own business!! i don't know you, you don't know me and that's okay honey it can stay that way i promise <3 i feel no need to be digging into your lives, so if you don't truly care about me don't dig into mine.
 
+if you start truly getting on my nerves, i will not hesitate to block you, so if i do it means you stink and you're annoying!! 
+
 oh, and if you are a man /hj
 ```
   # $${\color{purple}݁ ˖Ი𐑼⋆Thank-You!₊˚⊹♡}$$
