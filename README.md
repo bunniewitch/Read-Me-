@@ -1,4 +1,4 @@
- # $${\color{purple}݁ ˖Ი𐑼⋆CamiBun₊˚⊹♡}$$
+ # $${\color{purple}݁ ˖Ი𐑼⋆CamiCat₊˚⊹♡}$$
 ```
 Cami/Camilla
 
@@ -12,7 +12,7 @@ i love love love my FIANCE, yes i'm taken ENGAGED EVEN!
 
 our four boys (they're cats)
 
-bunnies, music, any kind of horror media, drawing and fashion!
+cats, bunnies, music, any kind of horror media, drawing and fashion!
 ```
 # $${\color{lightgreen}୨ৎ────Can-Do's────୨ৎ}$$
 ```
